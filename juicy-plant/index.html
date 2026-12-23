@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;600;700&family=Nunito+Sans:wght@300;400;600;700&family=Jost:wght@300;400;600;700&display=swap">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=2abe4804">
+<link rel="stylesheet" href="../assets/style.css?v=5251a214">
 <style>
 .j{--g:#2f4a2a;--y:#FFE8A3;font-family:Jost,Futura,system-ui,sans-serif}
 .j .intro2{display:grid;grid-template-columns:260px minmax(0,1fr);gap:56px;align-items:center;padding-top:clamp(56px,9vw,120px);padding-bottom:clamp(56px,9vw,120px)}
@@ -28,6 +28,9 @@
 .j .flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
 .j .flow3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .j .flow h3{font-size:16px;text-align:center}
+.j .ch .ico{display:block;width:52px;height:52px;object-fit:contain;margin:0 0 12px}
+.j .flow figure{display:flex;flex-direction:column;margin:0}
+.j .flow h3{min-height:2.7em;display:flex;align-items:flex-end;justify-content:center;line-height:1.35;margin:0 0 10px}
 .j .pers{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px}
 .j .pers .box{background:#fff;border-radius:14px;padding:24px;border:1px solid #ece7d4}
 .j .ill{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
@@ -48,7 +51,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="bar">
 <a class="logo" href="../" aria-label="Nati Edri, home"><svg class="wm" viewBox="0 0 795.72 115.78" role="img" aria-hidden="true"><path d="M92.31 53.89c0-26.58-13.45-44-41.14-44-27.22 0-41 17.45-41 44v56c0 2.89-1.76 4.17-4.64 4.17s-4.64-1.25-4.64-4.14v-56c0-30.77 16.17-52.87 50.28-52.87 33.78 0 50.43 22.1 50.43 52.84v56c0 2.89-2.08 4.17-4.8 4.17-2.41 0-4.49-1.28-4.49-4.17z"/><path d="M214.79 75h-77.65v34.9c0 2.89-2.24 4.17-4.64 4.17s-4.64-1.28-4.64-4.17V54.21c0-29.3 15.69-52.67 48-52.67 32.5 0 48.19 23.37 48.19 52.67v55.71c0 2.89-2.24 4.17-4.65 4.17-2.56 0-4.64-1.28-4.64-4.17zm-77.65-8.48h77.65V54.21c0-25.46-13.29-44.35-38.9-44.35-25.46 0-38.75 18.89-38.75 44.35z"/><path d="M286.2 9.54c-13.45.32-21.13 1.12-40 3.36-2.56.32-4.8-.8-5-3.68-.32-3.2 1.28-4.16 3.52-4.64A278.31 278.31 0 0 1 291.16.89c16.65 0 29 1.29 45.63 3.69 2.4.48 4 1.6 3.68 4.64-.32 2.72-2.4 3.84-5 3.68-18.89-2.24-26.58-3-40-3.36v99.74a4.5 4.5 0 0 1-4.64 4.81c-2.72 0-4.64-1.76-4.64-4.81z"/><path d="M360.48 6.82A4.42 4.42 0 0 1 365.13 2c3 0 4.64 1.76 4.64 4.8v102.48c0 3-1.92 4.81-4.64 4.81a4.42 4.42 0 0 1-4.65-4.81z"/><path d="M496.23 52c3.52 0 4.8 1.76 4.8 4.32 0 2.4-1.28 4.32-4.8 4.32h-49.79v42c7.84 2.24 24.33 3.52 33.94 3.52s25.3-.8 35.38-3.84c2.88-.64 4.81 1.76 4.81 4.16a4 4 0 0 1-2.73 3.84c-8.8 3.21-23.53 4.65-38.42 4.65-13.29 0-42.27-2.56-42.27-7V8.42c0-4.64 29.46-7.21 42.75-7.21 14.73 0 29.3 1.13 38.1 4.17 4.81 1.76 2.41 9.12-2.24 8.16C508.08 11.3 491 10 481.18 10s-26.9 1.28-34.74 3.36V52z"/><path d="M546.34 8.42c0-4.32 26.42-7.37 39.07-7.37 38.74 0 58.59 17.14 58.59 55.88 0 41.31-22.73 58-58.75 58-12 0-38.91-2.72-38.91-7zm9.29 94.94a132.38 132.38 0 0 0 29.3 3.36c31.22 0 49.47-13.77 49.47-49.79 0-37.78-19-47.71-49.15-47.71a136.68 136.68 0 0 0-29.62 3.2z"/><path d="M673 7.78c0-2.56 1.28-3.52 4.81-4 7.2-1.28 24.33-2.41 34.26-2.41 24 0 45.63 7.37 45.63 32.67 0 19.53-11 29.13-26.74 33.14 18.41 11.52 16.49 37.62 30.42 38.26 1.92.32 4.16 1 4.16 4.32 0 2.89-1.76 4.33-4.8 4.33-24.82 0-16.17-42.43-48.67-44.51h-3.69a176.07 176.07 0 0 1-26.09-1.76v41.46c0 3.21-1.76 4.81-4.65 4.81s-4.64-1.6-4.64-4.81zm9.29 51.55a216.63 216.63 0 0 0 28.18 1.92c21 0 37.94-5.6 37.94-26.89 0-18.9-15.69-24.5-35.38-24.5a259.44 259.44 0 0 0-30.74 1.92z"/><path d="M785.53 6.82A4.41 4.41 0 0 1 790.18 2c3 0 4.64 1.76 4.64 4.8v102.48c0 3-1.92 4.81-4.64 4.81s-4.65-1.76-4.65-4.81z"/></svg></a>
-<button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+<button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span class="hb" aria-hidden="true"><i></i><i></i><i></i></span></button>
 <nav class="nav" id="nav" aria-label="Site">
 <div class="dd"><button aria-expanded="false">Projects <svg class="chev" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul><li><a href="../vets/">Vets</a></li><li><a href="../juicy-plant/" aria-current="page">Juicy Plant</a></li><li><a href="../happy-dog/">Happy Dog</a></li><li><a href="../worriedminds/">Worried Minds</a></li><li><a href="../matan-elihay/">Matan Elihay</a></li></ul></div>
 <a href="../about-me/">About me</a>
@@ -64,9 +67,9 @@
 
 <section class="tldr2" style="--tl:#2f4a2a"><div class="wrap"><div><b>The problem</b><p>People who want succulents nearby hit three walls: no care info, no stock and high prices.</p></div><div><b>My role</b><p>UX/UI designer, user researcher and illustrator. Figma, Illustrator, Photoshop.</p></div><div><b>The result</b><p>A community app for GPS-based plant swaps, with care tips shared by neighbors.</p></div></div></section>
 <section class="sec"><div class="wrap"><h2 class="t">The Challenge</h2><p class="lead">Reducing uncertainty and improving accessibility to local plant exchange and knowledge in urban settings.</p><p class="lead">It started from my own frustration as a succulent owner. These are the three walls I kept hitting.</p>
-<div class="ch"><div><h3>No Info</h3><p>Both the plants and how to treat them are unknown.</p></div><div><h3>Uncertainty</h3><p>Plant inventory not available</p></div><div><h3>Prices</h3><p>The prices are too high</p></div></div></div></section>
+<div class="ch"><div><img class="ico" src="../assets/img/jpi-noinfo.png?v=d83b26e0" alt="" width="52" height="52"><h3>No Info</h3><p>Both the plants and how to treat them are unknown.</p></div><div><img class="ico" src="../assets/img/jpi-uncertainty.png?v=415634d1" alt="" width="52" height="52"><h3>Uncertainty</h3><p>Plant inventory not available</p></div><div><img class="ico" src="../assets/img/jpi-prices.png?v=bfded417" alt="" width="52" height="52"><h3>Prices</h3><p>The prices are too high</p></div></div></div></section>
 <section class="sec sol"><div class="wrap"><h2 class="t">The Solution</h2><p class="lead">A community-based mobile application that facilitates GPS-based plant exchange and peer-to-peer knowledge sharing.</p><p class="lead">Early wireframes included a user grade quiz. The final version left it out and centers on swapping and tips.</p>
-<div class="ch"><div><h3>Knowledge</h3><p>Learn from the community &amp; save money</p></div><div><h3>Visibility</h3><p>Find available plants nearby, based on GPS</p></div><div><h3>Gaining data</h3><p>Keeping data on your plant</p></div></div></div></section>
+<div class="ch"><div><img class="ico" src="../assets/img/jpi-knowledge.png?v=7e290e8f" alt="" width="52" height="52"><h3>Knowledge</h3><p>Learn from the community &amp; save money</p></div><div><img class="ico" src="../assets/img/jpi-visibility.png?v=02c45bc6" alt="" width="52" height="52"><h3>Visibility</h3><p>Find available plants nearby, based on GPS</p></div><div><img class="ico" src="../assets/img/jpi-data.png?v=defaf612" alt="" width="52" height="52"><h3>Gaining data</h3><p>Keeping data on your plant</p></div></div></div></section>
 
 <section class="sec coral"><div class="wrap two"><div><h2 class="t">Main feature: Exchange plant</h2><p class="lead">The primary goal of this feature is to provide users with easy and accessible ways to acquire plants for their homes, while leveraging the community for education and knowledge sharing.</p></div>
 <figure class="m vid pv"><video src="../assets/video/juicy-exchange.mp4?v=e267b09e" poster="../assets/video/juicy-exchange.jpg?v=778cdf3d" autoplay muted loop playsinline aria-label="Screen recording: exchanging a plant in Juicy Plant"></video></figure></div></section>
@@ -100,5 +103,5 @@
 </div>
 </main>
 <footer class="foot"><div class="soc"><a href="https://www.linkedin.com/in/nati-edri-7804a3175/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4z"/></svg></a><a href="https://www.facebook.com/nati.edri.77" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a></div>© 2026 Nati Edri. All rights reserved.<br><span class="quip">Hand-built, QA-tested, zero popups harmed.</span></footer>
-<script src="../assets/site.js?v=2abe4804"></script>
+<script src="../assets/site.js?v=5251a214"></script>
 </body></html>

@@ -1,10 +1,16 @@
 {
   const top = document.querySelector('.top');
   const mb = document.querySelector('.menu-btn');
-  if (mb) mb.addEventListener('click', () => {
-    const o = top.classList.toggle('open');
-    mb.setAttribute('aria-expanded', o);
-  });
+  const closeMenu = () => { top.classList.remove('open'); mb.setAttribute('aria-expanded', false); };
+  if (mb) {
+    mb.addEventListener('click', () => {
+      const o = top.classList.toggle('open');
+      mb.setAttribute('aria-expanded', o);
+      mb.setAttribute('aria-label', o ? 'Close menu' : 'Menu');
+    });
+    document.addEventListener('click', e => { if (top.classList.contains('open') && !top.contains(e.target)) { closeMenu(); mb.setAttribute('aria-label', 'Menu'); } });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && top.classList.contains('open')) { closeMenu(); mb.setAttribute('aria-label', 'Menu'); mb.focus(); } });
+  }
   const dd = document.querySelector('.dd');
   if (dd) {
     const b = dd.querySelector('button');
