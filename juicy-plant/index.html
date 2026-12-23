@@ -8,9 +8,9 @@
 <meta property="og:title" content="Juicy Plant | Nati Edri"><meta property="og:description" content="Juicy Plant: a community plant exchange mobile app, UX/UI case study by Nati Edri.">
 <meta property="og:image" content="https://nati-e-designs.com/assets/img/15770a25f6b946d3a6dd0704cecf059f.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;600;700&family=Nunito+Sans:wght@300;400;600;700&family=Jost:wght@300;400;600;700&family=Kelly+Slab&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;600;700&family=Nunito+Sans:wght@300;400;600;700&family=Jost:wght@300;400;600;700&display=swap">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=785b3bef">
+<link rel="stylesheet" href="../assets/style.css?v=447f2606">
 <style>
 .j{--g:#2f4a2a;--y:#FFE8A3;font-family:Jost,Futura,system-ui,sans-serif}
 .j .intro2{display:grid;grid-template-columns:260px minmax(0,1fr);gap:56px;align-items:center;padding-top:clamp(56px,9vw,120px);padding-bottom:clamp(56px,9vw,120px)}
@@ -43,18 +43,6 @@
 
 /* contrast fixes (WCAG AA): dark text on the coral and sky bands */
 .j .coral,.j .sky{color:#1e1e1e}.j .coral a,.j .sky a{color:#1e1e1e}
-/* Wix match, Dec 23: Comfortaa intro, centered challenge and solution with icons, slab titles, wave */
-.j .intro2{font-family:Comfortaa,sans-serif;padding-bottom:40px}.j dl{font-size:19px}.j dt{font-weight:700}.j .intro2 .lead{font-size:17px;line-height:1.5}
-.j .intro2 a{color:#2f4ad0}.j .intro2 h1{font:600 22px Comfortaa,sans-serif;color:#333}
-.j .badge,.j .badge .m{width:130px;height:130px}
-.j .jdown{text-align:center;padding:10px 0 20px}.j .jdown .down{border-color:#111;color:#111;margin-top:0}.j .jdown .down:hover{background:#111;color:#fff}
-.j .jc{text-align:center}.j .jc h2.t{font:400 clamp(30px,3.2vw,40px)/1.1 'Kelly Slab',Comfortaa,serif}
-.j .jc .lead{margin-left:auto;margin-right:auto;font-weight:300;font-size:20px}.j .jc .lead:first-of-type{font-family:Comfortaa,sans-serif;font-weight:400;max-width:960px}
-.j .jc .ch div{border:0;background:transparent!important;padding:10px}.j .jc .ch img{width:54px;height:54px;margin:0 auto 14px;display:block}
-.j .jc .ch h3{font-weight:400;font-size:22px}.j .jc .ch p{font-weight:300;font-size:18px;color:#333!important}
-.j hr.jl{border:0;border-top:1px solid #111;max-width:1012px;margin:0 auto;width:calc(100% - 48px)}
-.j .sky.wave{position:relative;margin-top:70px}.j .sky.wave::before{content:'';position:absolute;left:0;right:0;top:-69px;height:70px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 70' preserveAspectRatio='none'%3E%3Cpath d='M0 62C120-8 260 0 420 40s300 20 440-10 300-40 420 30V70H0z' fill='%23a4d4eb'/%3E%3C/svg%3E") center/100% 100% no-repeat}
-.j .sky h3{color:#fff;font-weight:300;font-size:19px}
 </style>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
@@ -75,17 +63,15 @@
 <a href="https://www.figma.com/proto/1lIYpVhOS0EgschPIew6G4/Juicy-plant?node-id=4%3A99&scaling=scale-down&page-id=0%3A1&starting-point-node-id=4%3A100">View the Full User Flow &amp; Prototype</a></div></div>
 
 <section class="tldr2" style="--tl:#2f4a2a"><div class="wrap"><div><b>The problem</b><p>People who want succulents nearby hit three walls: no care info, no stock and high prices.</p></div><div><b>My role</b><p>UX/UI designer, user researcher and illustrator. Figma, Illustrator, Photoshop.</p></div><div><b>The result</b><p>A community app for GPS-based plant swaps, with care tips shared by neighbors.</p></div></div></section>
-<div class="jdown"><a class="down" href="#challenge" aria-label="Scroll to the challenge">V</a></div>
-<section class="sec jc" id="challenge"><div class="wrap"><h2 class="t">The Challenge</h2><p class="lead">Reducing uncertainty and improving accessibility to local plant exchange and knowledge in urban settings.</p><p class="lead">It started from my own frustration as a succulent owner. These are the three walls I kept hitting.</p>
-<div class="ch"><div><img src="../assets/img/jpi-uncertainty.png?v=415634d1" alt="" width="54" height="54"><h3>Uncertainty</h3><p>Plant inventory not available</p></div><div><img src="../assets/img/jpi-noinfo.png?v=d83b26e0" alt="" width="54" height="54"><h3>No Info</h3><p>Both the plants and how to treat them are unknown.</p></div><div><img src="../assets/img/jpi-prices.png?v=bfded417" alt="" width="54" height="54"><h3>Prices</h3><p>The prices are too high</p></div></div></div></section>
-<hr class="jl">
-<section class="sec sol jc"><div class="wrap"><h2 class="t">The Solution</h2><p class="lead">A community-based mobile application that facilitates GPS-based plant exchange and peer-to-peer knowledge sharing.</p><p class="lead">Early wireframes included a user grade quiz. The final version left it out and centers on swapping and tips.</p>
-<div class="ch"><div><img src="../assets/img/jpi-visibility.png?v=02c45bc6" alt="" width="54" height="54"><h3>Visibility</h3><p>Find available plants nearby, based on GPS</p></div><div><img src="../assets/img/jpi-knowledge.png?v=7e290e8f" alt="" width="54" height="54"><h3>Knowledge</h3><p>Learn from the community &amp; save money</p></div><div><img src="../assets/img/jpi-data.png?v=defaf612" alt="" width="54" height="54"><h3>Gaining data</h3><p>Keeping data on your plant</p></div></div></div></section>
+<section class="sec"><div class="wrap"><h2 class="t">The Challenge</h2><p class="lead">Reducing uncertainty and improving accessibility to local plant exchange and knowledge in urban settings.</p><p class="lead">It started from my own frustration as a succulent owner. These are the three walls I kept hitting.</p>
+<div class="ch"><div><h3>No Info</h3><p>Both the plants and how to treat them are unknown.</p></div><div><h3>Uncertainty</h3><p>Plant inventory not available</p></div><div><h3>Prices</h3><p>The prices are too high</p></div></div></div></section>
+<section class="sec sol"><div class="wrap"><h2 class="t">The Solution</h2><p class="lead">A community-based mobile application that facilitates GPS-based plant exchange and peer-to-peer knowledge sharing.</p><p class="lead">Early wireframes included a user grade quiz. The final version left it out and centers on swapping and tips.</p>
+<div class="ch"><div><h3>Knowledge</h3><p>Learn from the community &amp; save money</p></div><div><h3>Visibility</h3><p>Find available plants nearby, based on GPS</p></div><div><h3>Gaining data</h3><p>Keeping data on your plant</p></div></div></div></section>
 
 <section class="sec coral"><div class="wrap two"><div><h2 class="t">Main feature: Exchange plant</h2><p class="lead">The primary goal of this feature is to provide users with easy and accessible ways to acquire plants for their homes, while leveraging the community for education and knowledge sharing.</p></div>
 <figure class="m vid pv"><video src="../assets/video/juicy-exchange.mp4?v=e267b09e" poster="../assets/video/juicy-exchange.jpg?v=778cdf3d" autoplay muted loop playsinline aria-label="Screen recording: exchanging a plant in Juicy Plant"></video></figure></div></section>
 
-<section class="sec sky wave"><div class="wrap"><h2 class="t">Application Flow</h2>
+<section class="sec sky"><div class="wrap"><h2 class="t">Application Flow</h2>
 <div class="flow "><figure><h3>Adding a plant basic info</h3><figure class="m " data-label="Adding a plant basic info"><img src="../assets/img/e387c24ba0c6403f81c15a6d1e4ef228.png?v=0db69126" alt="Adding a plant basic info" loading="lazy"></figure></figure><figure><h3>Adding a plant tip</h3><figure class="m " data-label="Adding a plant tip"><img src="../assets/img/2ae04e86f59c4e1099fed9263b2c2f12.png?v=e7973ea4" alt="Adding a plant tip" loading="lazy"></figure></figure><figure><h3>Adding a plant tip</h3><figure class="m " data-label="Adding a plant tip"><img src="../assets/img/0213b37f430a4b2a951897cd3506337e.png?v=3e4e5902" alt="Adding a plant tip" loading="lazy"></figure></figure><figure><h3>Summary: tips</h3><figure class="m " data-label="Summary: tips"><img src="../assets/img/0fb61bab3cbb42be8a1502faccea4ba0.png?v=2949e232" alt="Summary: tips" loading="lazy"></figure></figure></div>
 <p style="margin-top:20px"><a href="https://www.figma.com/proto/1lIYpVhOS0EgschPIew6G4/Juicy-plant?node-id=4%3A99&scaling=scale-down&page-id=0%3A1&starting-point-node-id=4%3A100">View the Full User Flow &amp; Prototype</a></p></div></section>
 
@@ -113,6 +99,6 @@
 <div class="two"><figure class="m " data-label="Juicy Plant mockup"><img src="../assets/img/0cd963540a5446178c507cc3215bc562.png?v=74b5f42f" alt="Juicy Plant mockup" loading="lazy"></figure><figure class="m " data-label="Juicy Plant mockup"><img src="../assets/img/f901673f325a4480a4b0516118ca3548.png?v=82c71b21" alt="Juicy Plant mockup" loading="lazy"></figure><figure class="m " data-label="Juicy Plant mockup"><img src="../assets/img/302124043ad249e4a5755f613a972902.png?v=b29986b2" alt="Juicy Plant mockup" loading="lazy"></figure><figure class="m " data-label="Juicy Plant mockup"><img src="../assets/img/12d028fd33154326a10c1014415b461d.png?v=1d584046" alt="Juicy Plant mockup" loading="lazy"></figure></div></div></section>
 </div>
 </main>
-<footer class="foot"><a class="ne" href="../" aria-label="Nati Edri, home"><img src="../assets/img/ne-mini.png?v=f11c02cd" alt="" width="56" height="34"></a><div class="soc"><a href="https://www.linkedin.com/in/nati-edri-7804a3175/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4z"/></svg></a><a href="https://www.facebook.com/nati.edri.77" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a></div><div class="cr">© 2026 Nati Edri. All rights reserved.<span class="quip">Hand-built, QA-tested, zero popups harmed.</span></div></footer>
-<script src="../assets/site.js?v=785b3bef"></script>
+<footer class="foot"><div class="soc"><a href="https://www.linkedin.com/in/nati-edri-7804a3175/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4z"/></svg></a><a href="https://www.facebook.com/nati.edri.77" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a></div>© 2026 Nati Edri. All rights reserved.<br><span class="quip">Hand-built, QA-tested, zero popups harmed.</span></footer>
+<script src="../assets/site.js?v=447f2606"></script>
 </body></html>
