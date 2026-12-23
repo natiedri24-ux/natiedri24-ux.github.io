@@ -92,7 +92,7 @@ figcaption{font-size:14px;color:var(--soft);margin-top:10px}
 .about .txt b{font-weight:700}
 .about .close{font-weight:700}
 .mailnote{font:13px var(--fb);color:var(--soft);margin-top:8px;text-align:center}
-@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr);gap:40px;padding:40px 0}}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr);gap:40px;padding-top:40px;padding-bottom:40px}}
 
 /* contact */
 .contact{min-height:calc(100svh - 72px - 140px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:60px 24px}
