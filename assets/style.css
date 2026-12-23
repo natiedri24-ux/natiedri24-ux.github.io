@@ -203,3 +203,4 @@ body:has(.contact) .foot{display:none}
 .card.dk .m img{mix-blend-mode:multiply}
 .card.dk.navy .m{background:linear-gradient(180deg,#2a5fa6 0%,#6f98cc 45%,#f4f7fb 100%)}
 .drow.slide .in{scroll-padding-inline:clamp(20px,3vw,42px)}
+body:has(.mt) .tldr2 .wrap>*{text-align:center}
