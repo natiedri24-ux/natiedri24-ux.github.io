@@ -200,3 +200,6 @@ body:has(.contact) .foot{display:none}
 .drow.slide .in{display:flex;gap:clamp(24px,7vw,100px);overflow-x:auto;padding:0 clamp(20px,3vw,42px) 14px;scroll-snap-type:x mandatory;scrollbar-color:#888 #f2f2f2}
 .drow.slide button{flex:0 0 auto;scroll-snap-align:start}.drow.slide .m{height:clamp(300px,36vw,505px)}.drow.slide .m img{height:100%;width:auto}
 @media(max-width:700px){.drow.r4 .in{grid-template-columns:repeat(2,minmax(0,1fr))}.drow.r3 .in{gap:16px}}
+.card.dk .m img{mix-blend-mode:multiply}
+.card.dk.navy .m{background:linear-gradient(180deg,#2a5fa6 0%,#6f98cc 45%,#f4f7fb 100%)}
+.drow.slide .in{scroll-padding-inline:clamp(20px,3vw,42px)}
