@@ -39,7 +39,8 @@ p{margin:0 0 1em}
  .nav>a,.nav>.dd>button{border-left:0;padding:14px 24px;font-size:19px}
  .dd{flex-direction:column}.dd ul{position:static;display:block;box-shadow:none;padding:0 0 0 16px;min-width:0}
  .nav>.dd>button{display:flex;align-items:center;justify-content:space-between;width:100%}
- .dd ul{display:none;border:0;border-radius:0;margin:0;padding:0 0 6px 16px}
+ .dd ul{display:none;border:1px solid #f0e4cf;border-radius:14px;margin:2px 24px 10px;padding:6px;background:#fff}
+ .dd ul a{padding:11px 14px}
  .dd.open ul{display:block}
  .nav>.dd>button .chev{width:18px;height:18px}
 }
