@@ -25,7 +25,7 @@
   });
 
   // lightbox: doodles and case-study images open large
-  const targets = [...document.querySelectorAll('.doodles button img, .cs .m img')];
+  const targets = [...document.querySelectorAll('.doodles button img, .doodles2 button img, .cs .m img')];
   if (targets.length) {
     const lb = document.createElement('dialog');
     lb.className = 'lb'; lb.setAttribute('aria-label', 'Image');
