@@ -104,6 +104,12 @@ body:has(.wh){background:#f4f3ee}
 .wh .ln{list-style:none;padding:0;margin:10px 0 0;font-size:13px}
 .wh .ln li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #eef2f1;padding:5px 0}
 .wh .ln small{display:block;color:#9c3b1f;font-size:11px}
+.wh table.tl{width:100%;border-collapse:collapse;font-size:12.5px}
+.wh table.tl th{font-weight:400;color:#5c686a;font-size:11.5px;text-align:right;padding:4px 4px 6px;border-bottom:1px solid #dde4e2}
+.wh table.tl td{padding:7px 4px;border-bottom:1px solid #dde4e2;vertical-align:top}
+.wh table.tl td:not(:first-child){text-align:center;font-variant-numeric:tabular-nums;direction:ltr}
+.wh table.tl tr.lo td{background:#fdeae1}
+.wh table.tl small{display:block;color:#9c3b1f;font-size:11px}
 .wh .cap{font:500 13px/1.4 var(--mono);color:var(--soft);margin-top:14px;text-align:center}
 .wh .sketch{max-width:640px;margin:28px auto 0;border:2px solid var(--ink);border-radius:6px;overflow:hidden;background:#fff;box-shadow:8px 8px 0 var(--yel)}
 .wh .ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:24px}
@@ -177,10 +183,18 @@ body:has(.wh){background:#f4f3ee}
 <div class="bk"><em>The Kite</em><div class="bx"><span><i>19</i></span></div></div>
 <div class="bk"><em>Tree House</em><div class="bx"><span><i>28</i></span></div></div>
 <div class="bk"><em>Red Boots</em><div class="bx"><span class="lo"><i>4</i></span></div></div>
-</div></div></div><figcaption class="cap">Stock dashboard, recreated with invented names</figcaption></figure><div><span class="n">DEC-03</span><h3>A dashboard from my sketch</h3><p>I drew the stock screen on paper first: a row of book series that slides sideways, each series with its books and a number on each. Reading books and flashcards get their own rows. Low stock turns peach.</p><p class="lab">Also</p><p>Clean, one font, two soft colors, mint and peach, and no blue.</p></div></div><div class="dec"><figure><div class="scr" aria-label="Recreated goods in screen">
+</div></div></div><figcaption class="cap">Stock dashboard, recreated with invented names</figcaption></figure><div><span class="n">DEC-03</span><h3>A dashboard from my sketch</h3><p>I drew the stock screen on paper first: a row of book series that slides sideways, each series with its books and a number on each. Reading books and flashcards get their own rows. Low stock turns peach.</p><p class="lab">Also</p><p>Clean, one font, two soft colors, mint and peach, and no blue.</p></div></div><div class="dec"><figure><div class="scr" aria-label="Recreated full list of one series, Hebrew interface, invented names">
+<div class="bar"><b>Star Path</b><span class="kp"><span>לסגור</span></span></div>
+<div class="body"><table class="tl"><tr><th>פריט</th><th>גדול</th><th>קטן</th><th>סה״כ</th><th>צפוי לצאת</th></tr>
+<tr><td>Star Path, Course Book</td><td>70</td><td>14</td><td><b>84</b></td><td>6</td></tr>
+<tr><td>Star Path, Stories &amp; More</td><td>60</td><td>14</td><td><b>74</b></td><td>0</td></tr>
+<tr><td>Star Path, מדריך למורה</td><td>54</td><td>6</td><td><b>60</b></td><td>2</td></tr>
+<tr><td>כרטיסי הברקה Star Path, יחידה 1</td><td>0</td><td>6</td><td><b>6</b></td><td>0</td></tr>
+<tr class="lo"><td>כרטיסי הברקה Star Path, יחידה 5<small>עומד להיגמר</small></td><td>0</td><td>4</td><td><b>4</b></td><td>0</td></tr>
+</table></div></div><figcaption class="cap">One series opened as a full list, both warehouses side by side</figcaption></figure><div><span class="n">DEC-04</span><h3>Tap a series, see every item</h3><p>The dashboard is for scanning. When you need the details, a tap on a series, or on a group like flashcards or big books, opens one continuous list of all its items, with both warehouses side by side.</p><p class="lab">Also</p><p>Each row shows the big warehouse, the small one, the total and what is about to ship. Low stock is marked in the row.</p></div></div><div class="dec"><figure><div class="scr" aria-label="Recreated goods in screen">
 <div class="bar"><b>הגיעה סחורה</b></div>
 <div class="body"><div class="drop">מצרפים את תעודת המשלוח, הפריטים מתמלאים ממנה, ומאשרים.<br><span class="pick">לצרף תעודת משלוח</span><br>PDF, סריקה או צילום מהטלפון</div>
-<ul class="ln"><li><span>Star Path, Course Book</span><b>40</b></li><li><span>Big Jump, Workbook<small>בתעודה 30, חסרים 2</small></span><b>28</b></li><li><span>The Kite</span><b>20</b></li></ul></div></div><figcaption class="cap">Goods in: attach the delivery note, check, confirm</figcaption></figure><div><span class="n">DEC-04</span><h3>Delivery note in, stock up</h3><p>New stock always enters the big warehouse. Instead of typing every line, you attach the supplier’s delivery note, the lines fill in from it, and you tick what really arrived. A missing box shows as a shortage.</p></div></div><div class="dec" style="grid-template-columns:minmax(0,1fr);max-width:820px"><div><span class="n">DEC-05</span><h3>Every number can be undone</h3><p>Stock is never typed into a field. It is worked out from the last count plus every movement after it. Each shipment that left today has Change and Cancel, and a cancel puts the books back.</p><p class="lab">Also</p><p>The team only looks. Only I and the editors I add can change the stock.</p></div></div></div>
+<ul class="ln"><li><span>Star Path, Course Book</span><b>40</b></li><li><span>Big Jump, Workbook<small>בתעודה 30, חסרים 2</small></span><b>28</b></li><li><span>The Kite</span><b>20</b></li></ul></div></div><figcaption class="cap">Goods in: attach the delivery note, check, confirm</figcaption></figure><div><span class="n">DEC-05</span><h3>Delivery note in, stock up</h3><p>New stock always enters the big warehouse. Instead of typing every line, you attach the supplier’s delivery note, the lines fill in from it, and you tick what really arrived. A missing box shows as a shortage.</p></div></div><div class="dec" style="grid-template-columns:minmax(0,1fr);max-width:820px"><div><span class="n">DEC-06</span><h3>Every number can be undone</h3><p>Stock is never typed into a field. It is worked out from the last count plus every movement after it. Each shipment that left today has Change and Cancel, and a cancel puts the books back.</p><p class="lab">Also</p><p>The team only looks. Only I and the editors I add can change the stock.</p></div></div></div>
 <figure class="sketch"><img src="../assets/img/wh-sketch.jpg?v=cf58ccfa" alt="Nati’s hand-drawn sketch of the stock dashboard, series names blurred" loading="lazy"></figure>
 <p class="cap">My first sketch of the stock screen. Series names are blurred.</p>
 </div></section>
