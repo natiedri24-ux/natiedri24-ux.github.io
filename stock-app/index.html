@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stock app | Nati Edri</title>
+<meta name="claude:search" content="Portfolio website of a UX and product designer with case studies, an about page, contact details and a doodle gallery. Clean white layout with a rounded font and a top menu, in the style of a personal design portfolio.">
+<meta name="description" content="An internal stock app that merges three order channels into one live stock count, designed by Nati Edri.">
+<link rel="canonical" href="https://www.nati-e-designs.com/stock-app">
+<meta property="og:title" content="Stock app | Nati Edri"><meta property="og:description" content="An internal stock app that merges three order channels into one live stock count, designed by Nati Edri.">
+<meta property="og:image" content="https://nati-e-designs.com/assets/img/15770a25f6b946d3a6dd0704cecf059f.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;600;700&family=Nunito+Sans:wght@300;400;600;700&family=Archivo+Black&family=Archivo:wght@400;600&family=IBM+Plex+Mono:wght@500&family=Alef:wght@400;700&display=swap">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css?v=818a174b">
+<style>
+.wh{--bg:#f4f3ee;--ink:#111111;--yel:#f5c400;--soft:#3b3b3b;--mint:#cfe8df;--mint2:#a9d3c5;--peach:#fbdccd;--peach2:#f0b99f;--deep:#2f6a5b;--hf:'Archivo Black',Archivo,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;color:var(--ink);font-family:Archivo,var(--fb)}
+body:has(.wh){background:#f4f3ee}
+.wh .stripe{height:14px;background:repeating-linear-gradient(-45deg,#111 0 14px,#f5c400 14px 28px)}
+.wh .hero{background:var(--bg);padding:clamp(48px,8vw,100px) 24px clamp(40px,6vw,72px);text-align:center}
+.wh .kick{display:inline-block;background:var(--ink);color:var(--yel);font:500 13px/1 var(--mono);letter-spacing:.12em;padding:8px 12px;border-radius:4px;margin:0 0 22px}
+.wh .hero h1{font:400 clamp(32px,5.2vw,62px)/1.02 var(--hf);text-transform:uppercase;max-width:960px;margin:0 auto 18px}
+.wh .hero .lead{font-size:clamp(18px,1.8vw,21px);color:var(--soft);max-width:680px;margin:0 auto}
+.wh .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:880px;margin:36px auto 0;text-align:start}
+.wh .stats div{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:0 0 14px;overflow:hidden}
+.wh .stats code{display:block;background:var(--yel);font:500 12px/1 var(--mono);padding:7px 12px;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.wh .stats b{display:block;font:400 clamp(24px,3vw,34px)/1.05 var(--hf);padding:0 12px}
+.wh .stats span{display:block;margin-top:6px;font-size:15px;color:var(--soft);line-height:1.35;padding:0 12px}
+@media(max-width:640px){.wh .stats{grid-template-columns:minmax(0,1fr)}}
+.wh .flow{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,.45fr) minmax(0,.8fr);align-items:center;gap:12px;max-width:880px;margin:40px auto 0;text-align:start}
+.wh .chs{display:grid;gap:10px}
+.wh .ch{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:10px 12px;font-size:15px;line-height:1.3;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:center}
+.wh .ch code{grid-row:span 2;background:var(--yel);border:2px solid var(--ink);border-radius:4px;font:500 12px/1 var(--mono);padding:6px}
+.wh .ch b{font-size:16px}.wh .ch span{color:var(--soft)}
+.wh .pipe{position:relative;height:160px}
+.wh .pipe i{position:absolute;inset-inline-start:0;width:12px;height:12px;background:var(--ink);border-radius:2px;animation:whgo 3s linear infinite;opacity:0}
+.wh .pipe i:nth-child(1){top:12%}.wh .pipe i:nth-child(2){top:48%;animation-delay:1s}.wh .pipe i:nth-child(3){top:84%;animation-delay:2s}
+@keyframes whgo{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(80px);opacity:0;top:48%}}
+.wh .one{background:var(--ink);color:#fff;border-radius:6px;padding:20px;text-align:center}
+.wh .one b{display:block;font:400 40px/1 var(--hf);color:var(--yel)}.wh .one span{font-size:14px;color:#e8e8e8}
+@media(max-width:640px){.wh .flow{grid-template-columns:minmax(0,1fr)}.wh .pipe{height:44px}.wh .pipe i{top:0!important;animation-name:whdown}.wh .pipe i:nth-child(1){left:20%}.wh .pipe i:nth-child(2){left:48%}.wh .pipe i:nth-child(3){left:76%}}
+@keyframes whdown{0%{transform:translate(0,0);opacity:0}20%{opacity:1}100%{transform:translate(0,32px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.wh .pipe i{animation:none;opacity:1}}
+.wh .tldr2{--tl:#111111;background:#fff;border-color:#111}
+.wh .sec.alt{background:#fff}
+.wh h2.t{font:400 clamp(26px,3.4vw,40px)/1.05 var(--hf);text-transform:uppercase;margin-bottom:12px}
+.wh .intro{font-size:18px;color:var(--soft);max-width:720px}
+/* the three channels, as small anonymized examples */
+.wh .chx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.wh .card{background:#fff;border:2px solid var(--ink);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.wh .card>header{background:var(--yel);border-bottom:2px solid var(--ink);padding:8px 12px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.wh .card>header b{font-size:16px}.wh .card>header code{font:500 12px/1 var(--mono)}
+.wh .card .ex{padding:12px;font-size:13px;flex:1}
+.wh .card p.n{padding:0 12px 14px;margin:0;color:var(--soft);font-size:15px}
+.wh .sheet{width:100%;border-collapse:collapse;font-size:12.5px}
+.wh .sheet th,.wh .sheet td{border:1px solid #c9c9c4;padding:4px 6px;text-align:left}
+.wh .sheet th{background:#ecebe5;font-weight:600}
+.wh .sheet .ok{background:#e3f1e9}
+.wh .mail{border:1px solid #d8d8d2;border-radius:6px;padding:10px;line-height:1.45}
+.wh .mail .fr{color:var(--soft);font-size:12px}
+.wh .mail code{font:500 12px var(--mono)}
+.wh .board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.wh .board div{background:#ecebe5;border-radius:4px;padding:6px;min-height:96px}
+.wh .board div>span{display:block;font-size:11px;font-weight:600;margin-bottom:4px}
+.wh .board i{display:block;font-style:normal;background:#fff;border:1px solid #c9c9c4;border-radius:4px;padding:4px;font-size:11px;margin-bottom:4px}
+.wh .board .cf{background:#fff3c2;outline:2px solid var(--ink)}
+.wh .board .big{color:var(--soft);text-decoration:line-through}
+.wh .count{margin-top:22px;background:var(--yel);border:2px solid var(--ink);border-radius:6px;padding:16px 20px;font-size:18px}
+@media(max-width:900px){.wh .chx{grid-template-columns:minmax(0,1fr)}}
+.wh .who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.wh .who div{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:18px}
+.wh .who b{display:block;font-size:18px;margin-bottom:4px}.wh .who p{margin:0;color:var(--soft)}
+@media(max-width:820px){.wh .who{grid-template-columns:minmax(0,1fr)}}
+.wh .dec{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(40px,6vw,72px)}
+.wh .dec:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}.wh .dec:nth-child(even) figure{order:2}
+.wh .dec .n{display:inline-block;background:var(--yel);border:2px solid var(--ink);border-radius:4px;font:500 13px/1 var(--mono);padding:5px 8px}
+.wh .dec h3{font:400 clamp(22px,2.4vw,28px)/1.1 var(--hf);text-transform:uppercase;margin:12px 0 10px}
+.wh .dec p{color:var(--soft);font-size:17px;margin:0 0 10px}
+.wh .dec .lab{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:14px 0 6px}
+@media(max-width:820px){.wh .dec,.wh .dec:nth-child(even){grid-template-columns:minmax(0,1fr)}.wh .dec:nth-child(even) figure{order:0}}
+.wh .rules{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:8px}
+.wh .rules li{background:#fff;border-inline-start:6px solid var(--yel);border-radius:4px;padding:10px 12px;font-size:15px;color:var(--ink)}
+.wh figure{margin:0}
+/* recreated app screens: the app's own colors (mint and peach), Hebrew UI, invented names */
+.wh .scr{background:#fff;border:2px solid var(--ink);border-radius:10px;box-shadow:8px 8px 0 var(--ink);overflow:hidden;font-family:Alef,Arial,sans-serif;direction:rtl;text-align:right}
+.wh .scr .bar{background:var(--mint);padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.wh .scr .bar b{font-size:18px}
+.wh .kp{display:flex;gap:6px}.wh .kp span{background:#fff;border:1px solid var(--mint2);border-radius:8px;padding:4px 8px;font-size:12px;white-space:nowrap}.wh .kp .hot{background:var(--peach);border-color:var(--peach2)}
+.wh .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:10px 12px;border-bottom:1px solid #dde4e2}
+.wh .tabs span{border:1px solid #dde4e2;border-radius:6px;padding:6px 4px;font-size:12px;text-align:center}.wh .tabs .on{background:var(--mint);border-color:var(--mint2);font-weight:700}
+.wh .body{padding:14px}
+.wh .sh{text-align:center;font-weight:700;font-size:16px;margin:4px 0 10px;direction:ltr}
+.wh .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;direction:ltr}
+.wh .bk{border:1px solid #dde4e2;border-top:6px solid var(--mint);border-radius:8px;padding:6px 6px 8px;text-align:center}
+.wh .bk em{display:block;font-style:normal;font-weight:700;font-size:14px;margin-bottom:6px}
+.wh .bx{display:flex;gap:4px;justify-content:center}
+.wh .bx span{flex:1;font-size:10px;line-height:1.1}
+.wh .bx i{display:block;font-style:normal;border:1.5px solid #5c686a;border-radius:6px;font-weight:700;font-size:14px;padding:4px 0;margin-top:3px}
+.wh .bx .lo i{border-color:var(--peach2);background:var(--peach)}
+.wh .dots{display:flex;justify-content:center;gap:6px;margin:8px 0 2px}.wh .dots i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--deep)}.wh .dots i:first-child{background:var(--deep)}
+.wh .cubes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.wh .cube{border:1px solid #dde4e2;border-radius:10px;padding:10px;font-size:13px;line-height:1.3}
+.wh .cube b{display:block;font-size:24px}.wh .cube.new{background:var(--peach);border-color:var(--peach2)}.wh .cube.on{background:var(--mint);border-color:var(--mint2)}
+.wh .drop{border:2px dashed var(--mint2);border-radius:12px;padding:16px;text-align:center;font-size:14px}
+.wh .drop .pick{display:inline-block;background:var(--mint);border:1px solid var(--mint2);border-radius:8px;padding:6px 14px;font-weight:700;margin:8px 0}
+.wh .ln{list-style:none;padding:0;margin:10px 0 0;font-size:13px}
+.wh .ln li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #eef2f1;padding:5px 0}
+.wh .ln small{display:block;color:#9c3b1f;font-size:11px}
+.wh .cap{font:500 13px/1.4 var(--mono);color:var(--soft);margin-top:14px;text-align:center}
+.wh .sketch{max-width:640px;margin:28px auto 0;border:2px solid var(--ink);border-radius:6px;overflow:hidden;background:#fff;box-shadow:8px 8px 0 var(--yel)}
+.wh .ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:24px}
+.wh .ba>div{border:2px solid var(--ink);border-radius:6px;padding:22px}
+.wh .ba .b4{background:#fff}.wh .ba .af{background:var(--yel)}
+.wh .ba h3{font:500 13px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.wh .ba ul{margin:0;padding-inline-start:20px;display:grid;gap:6px}
+@media(max-width:820px){.wh .ba{grid-template-columns:minmax(0,1fr)}}
+.wh .lim{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.wh .lim div{border-inline-start:6px solid var(--yel);background:#fff;border-radius:4px;padding:12px 16px}
+.wh .lim b{display:block;margin-bottom:4px}.wh .lim p{margin:0;color:var(--soft)}
+@media(max-width:820px){.wh .lim{grid-template-columns:minmax(0,1fr)}}
+.wh .ask{border:2px dashed #111;background:#fff3c2;color:#3b2f00;border-radius:6px;padding:16px 18px;font:15px/1.5 var(--fb);margin-top:18px}
+.wh .qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.wh .qs blockquote{margin:0;background:#fff;border:2px solid var(--ink);border-radius:6px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.wh .qs p{margin:0;font:400 20px/1.25 var(--hf)}
+.wh .qs cite{font:500 12px/1 var(--mono);font-style:normal;text-transform:uppercase;letter-spacing:.08em;background:var(--yel);border:2px solid var(--ink);border-radius:4px;padding:5px 8px;align-self:flex-start}
+@media(max-width:820px){.wh .qs{grid-template-columns:minmax(0,1fr)}}
+.wh .end{text-align:center}
+</style>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="bar">
+<a class="logo" href="../" aria-label="Nati Edri, home"><svg class="wm" viewBox="0 0 795.72 115.78" role="img" aria-hidden="true"><path d="M92.31 53.89c0-26.58-13.45-44-41.14-44-27.22 0-41 17.45-41 44v56c0 2.89-1.76 4.17-4.64 4.17s-4.64-1.25-4.64-4.14v-56c0-30.77 16.17-52.87 50.28-52.87 33.78 0 50.43 22.1 50.43 52.84v56c0 2.89-2.08 4.17-4.8 4.17-2.41 0-4.49-1.28-4.49-4.17z"/><path d="M214.79 75h-77.65v34.9c0 2.89-2.24 4.17-4.64 4.17s-4.64-1.28-4.64-4.17V54.21c0-29.3 15.69-52.67 48-52.67 32.5 0 48.19 23.37 48.19 52.67v55.71c0 2.89-2.24 4.17-4.65 4.17-2.56 0-4.64-1.28-4.64-4.17zm-77.65-8.48h77.65V54.21c0-25.46-13.29-44.35-38.9-44.35-25.46 0-38.75 18.89-38.75 44.35z"/><path d="M286.2 9.54c-13.45.32-21.13 1.12-40 3.36-2.56.32-4.8-.8-5-3.68-.32-3.2 1.28-4.16 3.52-4.64A278.31 278.31 0 0 1 291.16.89c16.65 0 29 1.29 45.63 3.69 2.4.48 4 1.6 3.68 4.64-.32 2.72-2.4 3.84-5 3.68-18.89-2.24-26.58-3-40-3.36v99.74a4.5 4.5 0 0 1-4.64 4.81c-2.72 0-4.64-1.76-4.64-4.81z"/><path d="M360.48 6.82A4.42 4.42 0 0 1 365.13 2c3 0 4.64 1.76 4.64 4.8v102.48c0 3-1.92 4.81-4.64 4.81a4.42 4.42 0 0 1-4.65-4.81z"/><path d="M496.23 52c3.52 0 4.8 1.76 4.8 4.32 0 2.4-1.28 4.32-4.8 4.32h-49.79v42c7.84 2.24 24.33 3.52 33.94 3.52s25.3-.8 35.38-3.84c2.88-.64 4.81 1.76 4.81 4.16a4 4 0 0 1-2.73 3.84c-8.8 3.21-23.53 4.65-38.42 4.65-13.29 0-42.27-2.56-42.27-7V8.42c0-4.64 29.46-7.21 42.75-7.21 14.73 0 29.3 1.13 38.1 4.17 4.81 1.76 2.41 9.12-2.24 8.16C508.08 11.3 491 10 481.18 10s-26.9 1.28-34.74 3.36V52z"/><path d="M546.34 8.42c0-4.32 26.42-7.37 39.07-7.37 38.74 0 58.59 17.14 58.59 55.88 0 41.31-22.73 58-58.75 58-12 0-38.91-2.72-38.91-7zm9.29 94.94a132.38 132.38 0 0 0 29.3 3.36c31.22 0 49.47-13.77 49.47-49.79 0-37.78-19-47.71-49.15-47.71a136.68 136.68 0 0 0-29.62 3.2z"/><path d="M673 7.78c0-2.56 1.28-3.52 4.81-4 7.2-1.28 24.33-2.41 34.26-2.41 24 0 45.63 7.37 45.63 32.67 0 19.53-11 29.13-26.74 33.14 18.41 11.52 16.49 37.62 30.42 38.26 1.92.32 4.16 1 4.16 4.32 0 2.89-1.76 4.33-4.8 4.33-24.82 0-16.17-42.43-48.67-44.51h-3.69a176.07 176.07 0 0 1-26.09-1.76v41.46c0 3.21-1.76 4.81-4.65 4.81s-4.64-1.6-4.64-4.81zm9.29 51.55a216.63 216.63 0 0 0 28.18 1.92c21 0 37.94-5.6 37.94-26.89 0-18.9-15.69-24.5-35.38-24.5a259.44 259.44 0 0 0-30.74 1.92z"/><path d="M785.53 6.82A4.41 4.41 0 0 1 790.18 2c3 0 4.64 1.76 4.64 4.8v102.48c0 3-1.92 4.81-4.64 4.81s-4.65-1.76-4.65-4.81z"/></svg></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span class="hb" aria-hidden="true"><i></i><i></i><i></i></span></button>
+<nav class="nav" id="nav" aria-label="Site">
+<div class="dd"><button aria-expanded="false">Projects <svg class="chev" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul><li><a href="../stock-app/" aria-current="page">Stock app</a></li><li><a href="../vets/">Vets</a></li><li><a href="../worriedminds/">Worried Minds</a></li><li><a href="../matan-elihay/">Matan Elihay</a></li><li><a href="../juicy-plant/">Juicy Plant</a></li><li><a href="../happy-dog/">Happy Dog</a></li></ul></div>
+<a href="../about-me/">About me</a>
+<a href="../contact-me/">Contact</a>
+<a href="../doodles/">Doodles</a>
+</nav></div></header>
+<main id="main">
+<div class="wh cs">
+<div class="stripe" aria-hidden="true"></div><section class="hero"><p class="kick">INTERNAL STOCK APP · 2026</p>
+<h1>Three order channels. One stock count nobody has to count.</h1>
+<p class="lead">A stock app for a small educational publisher with two warehouses. It used to take a walk to the warehouse and up to an hour of counting to know what we had.</p>
+<div class="stats"><div><code>TIME-TO-KNOW</code><b>1 hour → 0</b><span>to know what’s in stock, from counting by hand to opening the app</span></div><div><code>CHANNELS</code><b>3 → 1</b><span>order channels feeding one stock count</span></div><div><code>SYNC</code><b>Every hour</b><span>an automatic check updates the stock, Sunday to Thursday</span></div></div>
+<div class="flow" aria-hidden="true"><div class="chs"><div class="ch"><code>CH-01</code><b>School kits sheet</b><span>books out to schools</span></div><div class="ch"><code>CH-02</code><b>Website orders</b><span>arrive as emails</span></div><div class="ch"><code>CH-03</code><b>Quotes board</b><span>only small confirmed orders</span></div></div>
+<div class="pipe"><i></i><i></i><i></i></div><div class="one"><b>2,033</b><span>units in 2 warehouses, always current</span></div></div>
+</section>
+<section class="tldr2"><div class="wrap"><div><b>The problem</b><p>Orders came in through three channels, and the only way to know the real stock was to count every book by hand, 30 minutes to an hour each time.</p></div><div><b>My role</b><p>I designed the system and made every product decision. I used an AI coding tool to turn my designs into a working app. I’m the office manager, and the app’s main user.</p></div><div><b>The result</b><p>A live stock app for two warehouses and 89 items. All three channels update it automatically, and the team checks stock without leaving their desk.</p></div></div></section>
+<section class="sec"><div class="wrap"><h2 class="t">What was broken</h2>
+<p class="intro">Every channel lived somewhere else, and none of them knew about the others.</p>
+<div class="chx">
+<article class="card"><header><b>School kits sheet</b><code>CH-01</code></header><div class="ex"><table class="sheet"><tr><th>Kit</th><th>School</th><th>Books</th><th>Status</th></tr><tr><td>#216</td><td>Hilltop</td><td>12</td><td class="ok">Sent</td></tr><tr><td>#217</td><td>River Road</td><td>8</td><td class="ok">Sent</td></tr><tr><td>#218</td><td>Oak Park</td><td>15</td><td>To pack</td></tr></table></div><p class="n">Kits go out to schools. It isn’t a sale, so no invoice ever shows the books leaving.</p></article>
+<article class="card"><header><b>Website orders</b><code>CH-02</code></header><div class="ex"><div class="mail"><p class="fr">From: online shop · to: office inbox</p><b>New order <code>#5120</code></b><br>Star Path, Course Book × 2<br>Big Jump, Workbook × 1</div></div><p class="n">Each order arrived as an email in the office inbox, between everything else.</p></article>
+<article class="card"><header><b>Quotes board</b><code>CH-03</code></header><div class="ex"><div class="board"><div><span>Sent</span><i>Pine Hill · 6</i><i>Lakeside · 9</i></div><div class="cf"><span>Confirmed</span><i>Maple St · 4</i><i class="big">City network · 1,200</i></div><div><span>Lost</span><i>Elm Grove · 3</i></div></div></div><p class="n">Quotes to schools. Only small orders in Confirmed ship from us. The big ones don’t.</p></article>
+</div>
+<p class="count"><b>So to know what we had,</b> I went to the warehouse and counted every book by hand. That took 30 minutes to an hour, and it was out of date the moment the next order came in.</p>
+</div></section>
+<section class="sec alt" style="padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px)"><div class="wrap"><h2 class="t">Who uses it</h2>
+<div class="who"><div><b>Me, the office manager</b><p>Approves unclear shipments, logs deliveries, fixes counts.</p></div><div><b>The team</b><p>View only: they see what’s in stock without going to the warehouse.</p></div><div><b>Counting day</b><p>A count goes title by title, warehouse by warehouse, and can stop midway and continue later.</p></div></div>
+</div></section>
+<section class="sec"><div class="wrap"><h2 class="t">Key decisions</h2>
+<div><div class="dec"><figure><div class="scr" aria-label="Recreated outgoing shipments screen">
+<div class="bar"><b>משלוחים יוצאים</b></div>
+<div class="body"><div class="cubes">
+<div class="cube on"><strong>ערכות לבתי ספר</strong><b>4</b>יצאו היום<br>יורדות לפי הגיליון</div>
+<div class="cube"><strong>הזמנות מהאתר</strong><b>2</b>יצאו היום<br>יורדות מהמלאי לבד</div>
+<div class="cube"><strong>לוח הצעות מחיר</strong><b>0</b>מחכים לצאת<br>רק מה שאושר</div>
+<div class="cube new"><strong>לרשום משלוח שיצא</strong><b>+</b>המלאי יורד מיד</div>
+</div></div></div><figcaption class="cap">Outgoing shipments: one cube for each channel</figcaption></figure><div><span class="n">DEC-01</span><h3>Three channels feed one stock count</h3><p>Orders reach the office in three places. I set one rule for each channel, so every order takes the right number of books off the stock by itself.</p><ul class="rules"><li><b>School kits sheet:</b> a kit marked as handled has already left. It comes off the stock with no second approval.</li><li><b>Website orders:</b> they always ship from us, the same day, so they come off right away.</li><li><b>Quotes board:</b> only small orders in the Confirmed column count. The big ones don’t leave from our warehouses.</li></ul><p class="lab">Also</p><p>An automatic check reads all three every hour. An order where the book or the amount isn’t clear waits for my approval instead of guessing.</p></div></div><div class="dec" style="grid-template-columns:minmax(0,1fr);max-width:820px"><div><span class="n">DEC-02</span><h3>Calm over complete</h3><p>Seeing every open order at once is stressful. So the shipments screen shows one cube per channel, and a press opens that channel alone.</p><p class="lab">Options I weighed</p><p>One long list of every open order.</p></div></div><div class="dec"><figure><div class="scr" aria-label="Recreated stock dashboard, Hebrew interface, invented names">
+<div class="bar"><b>המחסן</b><div class="kp"><span>1,464 גדול</span><span>569 קטן</span><span class="hot">4 עומדים להיגמר</span></div></div>
+<div class="tabs"><span class="on">מלאי</span><span>הגיעה סחורה</span><span>משלוחים יוצאים</span><span>העברה / תיקון</span></div>
+<div class="body"><p class="sh">Books</p><div class="row">
+<div class="bk"><em>Sunny Steps</em><div class="bx"><span>CB<i>67</i></span><span>TG<i>33</i></span></div></div>
+<div class="bk"><em>Star Path</em><div class="bx"><span>CB<i>84</i></span><span>S&amp;M<i>74</i></span><span>TG<i>60</i></span></div></div>
+<div class="bk"><em>Big Jump</em><div class="bx"><span>CB<i>74</i></span><span>WB<i>71</i></span><span class="lo">Cards<i>3</i></span></div></div>
+</div><div class="dots"><i></i><i></i><i></i><i></i></div>
+<p class="sh">Library Books</p><div class="row">
+<div class="bk"><em>The Kite</em><div class="bx"><span><i>19</i></span></div></div>
+<div class="bk"><em>Tree House</em><div class="bx"><span><i>28</i></span></div></div>
+<div class="bk"><em>Red Boots</em><div class="bx"><span class="lo"><i>4</i></span></div></div>
+</div></div></div><figcaption class="cap">Stock dashboard, recreated with invented names</figcaption></figure><div><span class="n">DEC-03</span><h3>A dashboard from my sketch</h3><p>I drew the stock screen on paper first: a row of book series that slides sideways, each series with its books and a number on each. Reading books and flashcards get their own rows. Low stock turns peach.</p><p class="lab">Also</p><p>Clean, one font, two soft colors, mint and peach, and no blue.</p></div></div><div class="dec"><figure><div class="scr" aria-label="Recreated goods in screen">
+<div class="bar"><b>הגיעה סחורה</b></div>
+<div class="body"><div class="drop">מצרפים את תעודת המשלוח, הפריטים מתמלאים ממנה, ומאשרים.<br><span class="pick">לצרף תעודת משלוח</span><br>PDF, סריקה או צילום מהטלפון</div>
+<ul class="ln"><li><span>Star Path, Course Book</span><b>40</b></li><li><span>Big Jump, Workbook<small>בתעודה 30, חסרים 2</small></span><b>28</b></li><li><span>The Kite</span><b>20</b></li></ul></div></div><figcaption class="cap">Goods in: attach the delivery note, check, confirm</figcaption></figure><div><span class="n">DEC-04</span><h3>Delivery note in, stock up</h3><p>New stock always enters the big warehouse. Instead of typing every line, you attach the supplier’s delivery note, the lines fill in from it, and you tick what really arrived. A missing box shows as a shortage.</p></div></div><div class="dec" style="grid-template-columns:minmax(0,1fr);max-width:820px"><div><span class="n">DEC-05</span><h3>Every number can be undone</h3><p>Stock is never typed into a field. It is worked out from the last count plus every movement after it. Each shipment that left today has Change and Cancel, and a cancel puts the books back.</p><p class="lab">Also</p><p>The team only looks. Only I and the editors I add can change the stock.</p></div></div></div>
+<figure class="sketch"><img src="../assets/img/wh-sketch.jpg?v=cf58ccfa" alt="Nati’s hand-drawn sketch of the stock dashboard, series names blurred" loading="lazy"></figure>
+<p class="cap">My first sketch of the stock screen. Series names are blurred.</p>
+</div></section>
+<section class="sec alt" style="padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px)"><div class="wrap"><h2 class="t">What changed after launch</h2>
+<p class="intro">The team started checking stock on their own. When someone needs an item, they look it up in the app instead of calling me.</p>
+</div></section>
+<section class="sec"><div class="wrap"><h2 class="t">Constraints and trade-offs</h2>
+<div class="lim"><div><b>Real company data</b><p>The app runs on the real stock from day one, so a wrong deduction is a real mistake. Unclear orders wait for my approval rather than guessing.</p></div><div><b>One automatic check only</b><p>A second check running in parallel could take the same order off twice, so there is exactly one.</p></div><div><b>Built alongside my office work</b><p>I designed it and directed an AI coding tool, while keeping the office running.</p></div><div><b>Not tested yet</b><p>Reading a delivery note from a supplier’s PDF works. Reading one from a phone photo hasn’t been tried yet.</p></div></div>
+</div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><h2 class="t">Before and after</h2>
+<div class="ba"><div class="b4"><h3>Before</h3><ul><li>Counting every book by hand, 30 minutes to an hour</li><li>Orders spread across a sheet, an inbox and a quotes board</li><li>Stock out of date after the next order</li></ul></div><div class="af"><h3>After</h3><ul><li>Open the app: stock for both warehouses, right away</li><li>All three channels update it every hour</li><li>Low stock shows in peach, before it runs out</li><li>The team checks for themselves, no phone call</li></ul></div></div>
+<div class="qs"><blockquote><p>“It’s perfect.”</p><cite>A colleague</cite></blockquote><blockquote><p>“Very efficient. Thank you so much.”</p><cite>My manager</cite></blockquote><blockquote><p>“Now that I’m in, it’s so easy to check stock and work with it.”</p><cite>A colleague</cite></blockquote></div><p class="cap">Translated from Hebrew.</p>
+</div></section>
+<section class="sec end" style="padding-top:0"><div class="wrap"><h2 class="t">Next</h2><p class="intro" style="margin:0 auto">Testing delivery notes from a phone photo, and checking the first ones against the paper.</p></div></section>
+</div>
+</main>
+<footer class="foot"><div class="soc"><a href="https://www.linkedin.com/in/nati-edri-7804a3175/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4z"/></svg></a><a href="https://www.facebook.com/nati.edri.77" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a></div>© 2026 Nati Edri. All rights reserved.<br><span class="quip">Hand-built, QA-tested, zero popups harmed.</span></footer>
+<script src="../assets/site.js?v=818a174b"></script>
+</body></html>
