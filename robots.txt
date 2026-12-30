@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nati-e-designs.com/sitemap.xml
