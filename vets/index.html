@@ -12,6 +12,20 @@
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css?v=818a174b">
 <style>
+
+/* Dec 30: before/after drag compare (like the Lumo page) */
+.v .cmp{position:relative;margin-top:40px;border:1px solid #d6dde8;border-radius:12px;overflow:hidden;box-shadow:0 10px 24px rgba(13,31,53,.12);aspect-ratio:1646/1008;background:#fff;touch-action:pan-y}
+.v .cmp .m{margin:0;height:100%}.v .cmp img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.v .cmp-after,.v .cmp-before{position:absolute;inset:0}
+.v .cmp-before{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.v .cmp-line{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:var(--navy);pointer-events:none}
+.v .cmp-line i{position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--blue);border:3px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.v .cmp-line svg{position:absolute;inset:0;margin:auto;width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.v .cmp-l{position:absolute;top:12px;padding:4px 12px;border-radius:999px;font:600 13px/1.4 Outfit,sans-serif;pointer-events:none}
+.v .cmp-l.b{background:#fff;color:var(--navy);border:1px solid #c9d2df}.v .cmp-l.a{background:var(--blue);color:#fff;border:1px solid #fff}.v .cmp-l.l{left:12px}.v .cmp-l.r{right:12px}
+.v .cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.v .cmp input:focus-visible~.cmp-line i{outline:3px solid var(--navy);outline-offset:3px}
+.v .cmp+.cap{margin-top:12px;font-size:15px;color:#3b4a60;text-align:center}
 .v .tldr{background:#fff;border-bottom:1px solid #e6e9ef}
 .v .tldr .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding-top:36px;padding-bottom:36px}
 .v .tldr b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
@@ -267,9 +281,16 @@ body:has(.v){background:#0a1628}
 <section class="sec" id="problem"><div class="wrap">
 <h2 class="k">The problem</h2><p class="big">The System We Used Was Broken</p>
 <p class="intro">I didn't design VETS from a brief. I designed it from frustration.</p>
-<div style="margin-top:36px"><figure class="m " data-label="Legacy RapidVet client file with annotations"><img src="../assets/img/82a988fe903b486bb40c7fe13c815549.png?v=9e2fa6e7" alt="Legacy RapidVet client file with annotations" loading="lazy"></figure></div>
+<div style="margin-top:36px"><figure class="m " data-label="Legacy RapidVet client file with annotations"><img src="../assets/img/82a988fe903b486bb40c7fe13c815549.png?v=297fe3d5" alt="Legacy RapidVet client file with annotations" loading="lazy"></figure></div>
 <div class="three" style="margin-top:28px"><div class="card2"><h3>No hierarchy. No focus.</h3><p>Everything had the same weight. Urgent alerts sat next to routine labels, so things got missed.</p></div><div class="card2"><h3>7 clicks to record a vaccine.</h3><p>The tasks staff did dozens of times a day had the most friction. Every task started from zero.</p></div><div class="card2"><h3>One popup. One OK. Gone.</h3><p>Press OK and a critical alert vanished, with no way back. In a surgery room, that is a safety problem.</p></div></div>
 <p class="quote qc">So I designed the system I wished had existed when I was running the clinic.</p>
+<div class="cmp" style="--x:50%">
+<div class="cmp-after"><figure class="m " data-label="Before: the RapidVet client file, personal details blurred"><img src="../assets/img/vets-ba-before.jpg?v=0cf97f10" alt="Before: the RapidVet client file, personal details blurred" loading="lazy"></figure></div>
+<div class="cmp-before"><figure class="m " data-label="After: the VETS client file, with visits, alerts and billing in one view"><img src="../assets/img/vets-ba-after.jpg?v=22c56574" alt="After: the VETS client file, with visits, alerts and billing in one view" loading="lazy"></figure></div>
+<span class="cmp-line" aria-hidden="true"><i><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></i></span><span class="cmp-l a l">After</span><span class="cmp-l b r">Before</span>
+<input type="range" min="0" max="100" value="50" aria-label="Drag to compare the VETS client file with the RapidVet client file">
+</div>
+<p class="cap">Drag the line. After: the client file in VETS. Before: the same client file in RapidVet.</p>
 </div></section>
 
 <section class="sec alt" id="research"><div class="wrap">
@@ -344,6 +365,7 @@ body:has(.v){background:#0a1628}
     m.querySelector('.hprev').addEventListener('click',function(){show(cur-1)});
     m.querySelector('.hnext').addEventListener('click',function(){show(cur+1)});
   }
+  document.querySelectorAll('.v .cmp').forEach(function(c){var r=c.querySelector('input');var f=function(){c.style.setProperty('--x',r.value+'%')};r.addEventListener('input',f);f()});
   if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   document.documentElement.classList.add('rv');
   var count=function(el){
